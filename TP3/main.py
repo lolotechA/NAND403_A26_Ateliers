@@ -16,3 +16,4 @@ from ui import AnimationInterface
 # créer et afficher la fenêtre
 window = AnimationInterface()
 window.show()
+# correction

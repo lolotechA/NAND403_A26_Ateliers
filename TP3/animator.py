@@ -106,3 +106,4 @@ def generate_animation(ui):
 
     # terminer le groupe undo
     cmds.undoInfo(closeChunk=True)
+# correction
