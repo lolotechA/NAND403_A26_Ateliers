@@ -233,3 +233,4 @@ class AnimationInterface(QWidget):
 
         # ajouter le groupe à l'interface principale
         self.interface.addWidget(self.scale_group)
+# correction
